@@ -1,0 +1,32 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# RouterBench data: ~1.1 GB pickle + Hugging Face download cache (recreated on first run)
+data/.cache/
+data/*.pkl
+
+# Environment / secrets
+.env
+.env.*
+
+# OS
+.DS_Store
+
+# Local Jupyter state
+.jupyter/migrated
